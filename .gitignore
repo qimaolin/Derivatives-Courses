@@ -1,0 +1,7 @@
+.venv/
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+**/__pycache__/
+*.py[cod]
